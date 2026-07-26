@@ -1,24 +1,7 @@
-.error-box {
-    max-width: 480px;
-    padding: 2rem;
-    background: #fff;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-}
-
-.error-box h1 {
-    margin: 0 0 0.5rem;
+h1 {
     font-size: 1.5rem;
 }
 
-.status {
+.msg {
     color: #999;
-    font-size: 0.85rem;
-    margin-bottom: 1rem;
-}
-
-.error-box p {
-    margin: 0;
-    line-height: 1.5;
 }

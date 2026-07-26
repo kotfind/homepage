@@ -3,15 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ status }} - {{ title }}</title>
+  <title>{{ status_code }} {{ status_text }}</title>
   <link rel="stylesheet" href="/static/base.css">
   <link rel="stylesheet" href="/static/error.css">
 </head>
 <body>
-  <div class="error-box">
-    <h1>{{ title }}</h1>
-    <div class="status">{{ status }} {{ status_text }}</div>
-    <p>{{ message }}</p>
-  </div>
+  <main>
+    <h1>{{ status_code }} {{ status_text }}</h1>
+    <p class="msg">{{ msg }}</p>
+  </main>
 </body>
 </html>
