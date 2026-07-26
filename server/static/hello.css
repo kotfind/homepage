@@ -2,3 +2,8 @@ main {
     max-width: 480px;
     padding: 2rem;
 }
+
+.hint {
+    color: #999;
+}
+

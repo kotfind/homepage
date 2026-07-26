@@ -1,6 +1,7 @@
 use std::net::SocketAddr;
 
 mod errors;
+mod models;
 mod routes;
 mod run;
 mod templates;

@@ -2,12 +2,15 @@ use askama::Template;
 use axum::{Router, response::Html, routing::get};
 
 use crate::errors::WebError;
+use crate::models::ClientInfo;
 use crate::templates::HelloTemplate;
 
 use super::{not_found, static_files};
 
-async fn hello() -> Result<Html<String>, WebError> {
-    let tmpl = HelloTemplate { name: "World" };
+async fn hello(client: ClientInfo) -> Result<Html<String>, WebError> {
+    let tmpl = HelloTemplate {
+        ip: client.ip.to_string(),
+    };
     Ok(Html(tmpl.render()?))
 }
 
