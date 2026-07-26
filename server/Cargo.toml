@@ -8,3 +8,5 @@ askama.workspace = true
 axum.workspace = true
 thiserror.workspace = true
 tokio.workspace = true
+mime_guess.workspace = true
+rust-embed = { workspace = true, features = ["compression"] }

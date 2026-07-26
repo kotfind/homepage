@@ -9,5 +9,7 @@ edition = "2024"
 [workspace.dependencies]
 askama = "0.16"
 axum = "0.8"
+mime_guess = "2"
+rust-embed = "8"
 thiserror = "2"
 tokio = { version = "1", features = ["full"] }
