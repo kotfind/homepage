@@ -1,16 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ status_code }} {{ status_text }}</title>
-  <link rel="stylesheet" href="/static/base.css">
-  <link rel="stylesheet" href="/static/error.css">
-</head>
-<body>
-  <main>
-    <h1>{{ status_code }} {{ status_text }}</h1>
-    <p class="msg">{{ msg }}</p>
-  </main>
-</body>
-</html>
+{% extends "base.html" %}
+{% block title -%}{{ status_code }} {{ status_text }}{%- endblock %}
+{% block head -%}
+    <link rel="stylesheet" href="/static/error.css">
+{%- endblock %}
+{% block content -%}
+        <h1>{{ status_code }} {{ status_text }}</h1>
+        <p class="msg">{{ msg }}</p>
+{%- endblock %}
