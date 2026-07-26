@@ -29,6 +29,11 @@
           rust-analyzer
         ]);
 
+      rustPlatform = pkgs.makeRustPlatform {
+        cargo = rustToolchain;
+        rustc = rustToolchain;
+      };
+
       shell = mkShell {
         name = "homepage-shell";
         buildInputs =
@@ -40,7 +45,15 @@
             pkg-config
           ]);
       };
+
+      homepage = rustPlatform.buildRustPackage {
+        pname = "homepage-cli";
+        version = "0.1.0";
+        src = ./.;
+        cargoLock.lockFile = ./Cargo.lock;
+      };
     in {
+      packages.default = homepage;
       devShells.default = shell;
     });
 }
