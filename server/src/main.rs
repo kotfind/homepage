@@ -3,6 +3,7 @@ use std::net::SocketAddr;
 mod errors;
 mod routes;
 mod run;
+mod templates;
 
 #[tokio::main]
 async fn main() {

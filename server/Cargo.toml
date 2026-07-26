@@ -4,6 +4,7 @@ version.workspace = true
 edition.workspace = true
 
 [dependencies]
+askama.workspace = true
 axum.workspace = true
 thiserror.workspace = true
 tokio.workspace = true

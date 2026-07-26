@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ status }} - {{ title }}</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background: #f8f8f8;
+      color: #333;
+    }
+    .error-box {
+      max-width: 480px;
+      padding: 2rem;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.5rem;
+    }
+    .status {
+      color: #999;
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+    p {
+      margin: 0;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="error-box">
+    <h1>{{ title }}</h1>
+    <div class="status">{{ status }} {{ status_text }}</div>
+    <p>{{ message }}</p>
+  </div>
+</body>
+</html>
