@@ -1,0 +1,9 @@
+[package]
+name = "homepage-server"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+axum.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
